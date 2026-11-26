@@ -1,0 +1,45 @@
+:root {
+  color-scheme: dark;
+  --bg: #1e1e1e;
+  --ink: #dcddde;
+  --muted: #9a9ca0;
+  --accent: #e5484d;
+  --line: #333438;
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font: 16px/1.6 "Segoe UI", system-ui, sans-serif;
+}
+
+main {
+  max-width: 68ch;
+  margin: 0 auto;
+  padding: 48px 24px 64px;
+}
+
+h1 {
+  font-size: 32px;
+  margin: 0 0 8px;
+}
+
+h2 {
+  font-size: 19px;
+  margin: 32px 0 8px;
+  padding-top: 16px;
+  border-top: 1px solid var(--line);
+}
+
+.lead {
+  color: var(--muted);
+}
+
+a {
+  color: var(--accent);
+}
+
+code {
+  font-size: 14px;
+}
